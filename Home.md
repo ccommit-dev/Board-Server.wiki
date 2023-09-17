@@ -1,6 +1,6 @@
 <html>
 <body>
-<strong><h2>커밋 규칙</strong></h2>
+<strong><h2>커밋 규칙</h2></strong>
 <!--StartFragment-->
 타입 이름 | 내용
 -- | --

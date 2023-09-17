@@ -1,9 +1,7 @@
-<strong><h2>커밋 규칙</strong></h2>
-
 <html>
 <body>
+<strong><h2>커밋 규칙</strong></h2>
 <!--StartFragment-->
-
 타입 이름 | 내용
 -- | --
 feat | 새로운 기능에 대한 커밋
@@ -21,7 +19,9 @@ perf | 성능 개선에 대한 커밋
 </body>
 </html>
 
+
 ***
+
 
 <html>
 <body>

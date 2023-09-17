@@ -1,3 +1,5 @@
+<strong><h2>커밋 규칙</strong></h2>
+
 <html>
 <body>
 <!--StartFragment-->
@@ -18,6 +20,7 @@ perf | 성능 개선에 대한 커밋
 <!--EndFragment-->
 </body>
 </html>
+
 ***
 
 <html>
